@@ -6,6 +6,7 @@ def add_task():
     print("Task added!")
 
 def view_tasks():
+    print("First task:", tasks[0])  # BUG: Crashes with IndexError if tasks list is empty
     for i, t in enumerate(tasks, 1):
         print(f"{i}. {t}")
 
